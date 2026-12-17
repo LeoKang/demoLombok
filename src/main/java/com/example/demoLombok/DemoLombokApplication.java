@@ -8,6 +8,7 @@ import java.sql.DriverManager;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 
+// 3.1 JDBC
 @SpringBootApplication
 public class DemoLombokApplication {
     public static void main(String[] args) throws Exception {
